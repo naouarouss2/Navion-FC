@@ -627,6 +627,8 @@ I started journaling my 17th entry, and when I tried attaching an image to the j
 
 So I spent a lot of time on saving and matching old journal images from the Fallout website, copied them to a new folder in my repo, pushed them, and put the github link for each one of them in my journal.
 
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2019.png)
+
 **Total time spent : hours**
 
 

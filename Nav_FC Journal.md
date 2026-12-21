@@ -13,6 +13,7 @@ created_at: "2026-05-27"
 ## Content
 
 **26-05-2026**
+
 Today, I started making the schematics of my flight computer.
 It will feature :
 - 8 ESC Outputs

@@ -583,6 +583,8 @@ There were also some components that were out of stock, like the USB-C port, whi
 
 So for next time, I will have to figure out the parts' orentations and replace parts that are out of stock.
 
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2017.png)
+
 **Total time spent : 2.3 hours**
 
 ## Recording Links

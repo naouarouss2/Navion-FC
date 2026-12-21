@@ -324,9 +324,9 @@ I realized that I placed the MicroSD card reader very far inwards so I had to mo
 
 Next time I'll check that everything is okay, and start modeling the 3D printed case and preparing the config file for ArduPilot.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjY4MDIsInB1ciI6ImJsb2JfaWQifX0=--9f20364638761b179aa6910fcea2cd38c99da331/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%208.png)
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjY4MDMsInB1ciI6ImJsb2JfaWQifX0=--ea57bf217e49be275c6700d8218ce42769a10ba3/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%209.png)
 
 **Total time spent : 5.03 hours**
 ## Recording Links
@@ -352,7 +352,7 @@ I also added a jumper to connect both 5V rails in case I want to power the fligh
 
 I then exported a STEP file of the PCB with the tall components to make the enclosure later.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjcyNTcsInB1ciI6ImJsb2JfaWQifX0=--38865386e572f3217331497cf20b2cd15598f47e/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2010.png)
 
 **Total time spent : 0.5 hours**
 ## Recording Links
@@ -379,11 +379,11 @@ That now created 4 extra PWM channels if I want to use them for servos or ESCs.
 
 And finally, I wanted to generate the firmware to get over with it, but unfortunately I encountered a problem because I did not clone the Ardupilot github repo on my computer, I just downloaded it as zip and extracted it.
 
-When I tried cloning the repo, i got an error.
+When I tried cloning the repo, I got an error.
 
 It's already 5AM, so I will go to sleep and try again next time.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjc0NDMsInB1ciI6ImJsb2JfaWQifX0=--82a5ed02b01d9473890998b905ed97ff7ca87d45/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2011.png)
 
 **Total time spent : 3.25 hours**
 ## Recording Links

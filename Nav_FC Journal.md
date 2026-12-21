@@ -423,7 +423,7 @@ I hoped for a 6-hour lock-in session today, but I ended up barely reaching 2 hou
 
 Tomorrow I'll be making the 3D printed case, Zine page, and Github repository hopefully. I really want to submit this project as soon as possible.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjgwNzcsInB1ciI6ImJsb2JfaWQifX0=--fd556910ca1284d479f137e08a0b160fb1d302d3/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2012.png)
 
 **Total time spent : 2.05 hours**
 ## Recording Links
@@ -451,7 +451,7 @@ I also have to add some kind of mechanism to bring the buttons to the top so tha
 
 I really need to work more efficiently and with more motivation. I want to submit this project as soon as possible to be able to move onto something else.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjg2MjIsInB1ciI6ImJsb2JfaWQifX0=--1cc6b7ddf09e13c1860d9f851d6250db18d2b522/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2013.png)
 
 **Total time spent : 2 hours**
 ## Recording Links
@@ -484,7 +484,7 @@ I also started preparing the Github repository.
 
 Next time I'll be making a sticker that will go on the top of the case that will have labels for each connector, put the remaining files inside of the repo, write the README, make the zine page and finally submit !
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjkwNjYsInB1ciI6ImJsb2JfaWQifX0=--eb428e168e5a8c9f1c62f924d9b413d9ff06dc13/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2014.png)
 
 **Total time spent : 1.33 hours**
 ## Recording Links
@@ -518,7 +518,7 @@ I kept slicing the file in real time to check that the text can be printed clean
 
 Here is the final result :
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjk2NDYsInB1ciI6ImJsb2JfaWQifX0=--383fff71113ccf04707c9f5fd54338adb1123f1d/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2015.png)
 
 **Total time spent : 2.17 hours**
 
@@ -543,7 +543,7 @@ I then added all of the files inside of the repo and it should be ready for subm
 
 I will leave the Zine page for another day until I make sure to obtain my Visa.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA2MzYsInB1ciI6ImJsb2JfaWQifX0=--e9f9390db245529f01f1bb179c24235b70fa23e9/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2016.png)
 
 **Total time spent : 1 hour**
 ## Recording Links

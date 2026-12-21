@@ -629,8 +629,9 @@ So I spent a lot of time on saving and matching old journal images from the Fall
 
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2019.png)
 
-**Total time spent : hours**
-
+**Total time spent : 1 hour**
 
 ## Recording Links
+- https://lapse.hackclub.com/timelapse/c2t3Ij_LxWrS
+- https://lapse.hackclub.com/timelapse/nW1agjDk9_o9
 

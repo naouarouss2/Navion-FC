@@ -91,7 +91,7 @@ And finally, I checked for missing connections and marked all of the N.C. pins w
 
 **P.S. :** I also fixed some symbols while going through the schematic to avoid confusion when routing the PCB later.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjI2OTYsInB1ciI6ImJsb2JfaWQifX0=--6e6b41966e49e22c8bd9f1a5a7ac177a254c75ec/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image.png)
 
 **Total time spent : 5.68 hours**
 ## Recording Links
@@ -143,7 +143,7 @@ I left some pins not connected. Those didn't require any special features, so th
 
 Tomorrow I'll tidy up the schematic, and look at it very closely to catch any mistake, before hopping into the painful, yet enjoyable routing process :)
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjMzOTQsInB1ciI6ImJsb2JfaWQifX0=--b85ebd7b0a93ce45b5cc0394e3b1427f75ed2880/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(1).png)
 
 **Total time spent : 5.42 hours**
 ## Recording Links

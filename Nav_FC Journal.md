@@ -589,3 +589,30 @@ So for next time, I will have to figure out the parts' orentations and replace p
 
 - https://lapse.hackclub.com/timelapse/OEZgoDtq8jYN
 - https://lapse.hackclub.com/timelapse/PJm1vy2bTJUb
+
+# Entry 17
+
+## Content
+
+**17-12-2026**
+
+Today I replaced the USB-C connector of the board with one that is actually in stock at JLC PCB.
+
+I had to change the footprint and re-route some of its wiring, and I also had to edit the footprint to be able to connect the 4 shield pins to GND.
+
+And then I exported the PCB and uploaded it to JLCONE to check the quote, components placement, and component stock.
+
+I was surprised to see that another component went out of stock since last time.
+
+Now I have to change the IMU (MPU-9250), the barometer, and the SD Card slot. The problem is that JLC PCB don't have any MPU-9250 ICU, so I might go back to the MPU-6500 which lacks a magnometer.
+
+Also a lot of components were not oriented properly.
+
+Next time I will try to finish everything and hopefully finish this project and submit it. I want to start other projects.
+
+![alt text](image.png)
+
+**Total time spent : 0.8 hours**
+
+## Recording Links
+- https://lapse.hackclub.com/timelapse/SUi_ffWoML1x

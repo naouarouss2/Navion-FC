@@ -618,3 +618,17 @@ Next time I will try to finish everything and hopefully finish this project and 
 
 ## Recording Links
 - https://lapse.hackclub.com/timelapse/SUi_ffWoML1x
+
+# Entry 18
+
+## Content
+
+I started journaling my 17th entry, and when I tried attaching an image to the journal file and upload it to Github, I found out that no image was uploaded from the Fallout journal, and that local images were just uploaded in a messy way to the main repository folder.
+
+So I spent a lot of time on saving and matching old journal images from the Fallout website, copied them to a new folder in my repo, pushed them, and put the github link for each one of them in my journal.
+
+**Total time spent : hours**
+
+
+## Recording Links
+

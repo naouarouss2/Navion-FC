@@ -610,9 +610,9 @@ Also a lot of components were not oriented properly.
 
 Next time I will try to finish everything and hopefully finish this project and submit it. I want to start other projects.
 
-![alt text](image.png)
+![alt text](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2018.png)
 
-**Total time spent : 0.8 hours**
+**Total time spent : 0.75 hours**
 
 ## Recording Links
 - https://lapse.hackclub.com/timelapse/SUi_ffWoML1x

@@ -166,7 +166,7 @@ So I divided the sheet into sections and tried to label everything and make it a
 
 And in the end, I accidentally made a perfect poster :
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjQwODEsInB1ciI6ImJsb2JfaWQifX0=--e6aa2a6d22a9766655a72ae60e3d49bfb73831ef/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(3).png)
 
 It came out so clean :) I might actually print it on an A3 sheet.
 
@@ -217,8 +217,8 @@ I made some mounting holes to be able to secure the PCB to its future 3D printed
 
 Now, this should be the final layout of the PCB.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjQ3MDMsInB1ciI6ImJsb2JfaWQifX0=--04dec6817e691dc45f9994acc7120ec0aa9bdf9b/image.png)
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjQ3MDQsInB1ciI6ImJsb2JfaWQifX0=--fc4175f1a82f4c88843af71504fd1fc3256230ea/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%204.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%205.png)
 
 Let's hope that I won't have to change it later when routing.
 
@@ -253,7 +253,7 @@ I also routed some pull-up resistors, and the USB-C connector ESD protection on 
 
 I also oriented the IMU correctly to match the orientation found on the Pixhawk controllers, which is the default orientation Ardupilot expects, meaning the X axis aligned with the forward direction. And then, I routed the IMU to the MCU and its resistors and capacitors.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjUzMTAsInB1ciI6ImJsb2JfaWQifX0=--63c1a94a7e8bff1ce189720b83c40f9063d53f1f/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%206.png)
 
 **Total time spent : 1.92 hours**
 ## Recording Links
@@ -285,7 +285,7 @@ I wanted to change the buzzer's GPIO pin, but most of the timer pins were alread
 
 Now all that's left is routing the 5V and 3.3V lines, and making ground planes on the top and bottom layers.
  
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjYwMjIsInB1ciI6ImJsb2JfaWQifX0=--26735af306082f9475a2d39bd3c57cf216b28bf9/image.png)
+![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%207.png)
 
 **Total time spent : 1.83 hours**
 ## Recording Links

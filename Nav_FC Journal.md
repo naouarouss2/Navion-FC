@@ -32,7 +32,7 @@ I also made the reset button for the MCU, but I will continue working on the MCU
 
 I took a lot of inspiration from the [Merlyn411 FlightController project](https://github.com/YeetTheAnson/Merlyn411-FlightController/tree/main/PCB) and tried following its schematic in the difficult parts that I couldn't really understand, like the USB-C connector.
 
-![image.png](/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjExMzgsInB1ciI6ImJsb2JfaWQifX0=--85ab55fd9000337362b313b41089da1740f6182d/image.png)
+![alt text](<image (2).png>)
 
 **Total time spent : 2.11 hours**
 ## Recording Links

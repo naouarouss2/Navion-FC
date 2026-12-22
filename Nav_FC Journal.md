@@ -636,7 +636,7 @@ So I spent a lot of time on saving and matching old journal images from the Fall
 - https://lapse.hackclub.com/timelapse/c2t3Ij_LxWrS
 - https://lapse.hackclub.com/timelapse/nW1agjDk9_o9
 
-# Entry 18
+# Entry 19
 
 ## Content
 
@@ -656,7 +656,11 @@ So I redid the wiring and routing again to accomodate the new model.
 
 As for the parts orientation, it got very late, so I had to log off. 
 
-**Total time spent : hours**
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2020.png)
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2021.png)
+
+**Total time spent : 2.4 hours**
 
 ## Recording Links 
 - https://lapse.hackclub.com/timelapse/H-kanxFt_ftC
+- https://lapse.hackclub.com/timelapse/y6OuRWLLM-D1

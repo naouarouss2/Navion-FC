@@ -636,3 +636,27 @@ So I spent a lot of time on saving and matching old journal images from the Fall
 - https://lapse.hackclub.com/timelapse/c2t3Ij_LxWrS
 - https://lapse.hackclub.com/timelapse/nW1agjDk9_o9
 
+# Entry 18
+
+## Content
+
+Today I planned on finishing this project, but unfortunately that didn't happen :/
+I got extremely close tho :)
+
+The things that were left to fix were the parts that were out of stock, and the parts orientations.
+
+I started with replacing the SD card slot. Unfortunately there was no exact replacement that could use the existing footprint, so I replaced the slot model. I had to redo the wiring and the routing for this new reader.
+
+For the MPU-9250, I remembered that the MPU-6500 shares the exact same foorptint and wiring, it just lacks the magnometer inside. I decided to leave that part as is. When ordering, if JLC PCB restocks the MPU-9250, I'll order it, or else, I'll get the MPU-6500.
+
+And finally for the barometer, I started searching for an exact replacement, and Gemini suggested swapping it for a Bosch BMP338 which is often more available, and offers greater performance.
+
+But then I noticed that I could preorder the MS5611-01BA and keep the PCB as it is. But I decided to use the Bosch barometer instead. One thing about me is that I always want the best :)
+So I redid the wiring and routing again to accomodate the new model.
+
+As for the parts orientation, it got very late, so I had to log off. 
+
+**Total time spent : hours**
+
+## Recording Links 
+- https://lapse.hackclub.com/timelapse/H-kanxFt_ftC

@@ -1,8 +1,8 @@
 ---
-title: "Navion FC"
-author: "Oussama NAOUAR"
-description: "It is a small all-in-one flight controller used for autonomous vehicles. It will run Ardupilot and is compatible with any type of autonomous vehicles."
-created_at: "2026-05-27"
+Title: "Navion FC"
+Author: "Oussama NAOUAR"
+Description: "It is a small all-in-one flight controller used for autonomous vehicles. It will run Ardupilot and is compatible with any type of autonomous vehicles."
+Created at: "2026-05-27"
 ---
 
 # Entry 1
@@ -36,6 +36,7 @@ I took a lot of inspiration from the [Merlyn411 FlightController project](https:
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(2).png)
 
 **Total time spent : 2.11 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/BXDrrRpA9SfZ/timelapse-BXDrrRpA9SfZ.mp4
@@ -95,6 +96,7 @@ And finally, I checked for missing connections and marked all of the N.C. pins w
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image.png)
 
 **Total time spent : 5.68 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/sB3TUtUbuKgO/timelapse-sB3TUtUbuKgO.mp4
@@ -147,6 +149,7 @@ Tomorrow I'll tidy up the schematic, and look at it very closely to catch any mi
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(1).png)
 
 **Total time spent : 5.42 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/3U616glpNe8S/timelapse-3U616glpNe8S.mp4
@@ -188,7 +191,9 @@ And finally, I checked that every component gets inserted correctly in the PCB e
 Now I can say that the schematic is complete.
 
 Next time, I will start doing the PCB layout and routing. It will be fun :)
+
 **Total time spent : 1.65 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/0tKRoGTNL8fm/timelapse-0tKRoGTNL8fm.mp4
@@ -226,6 +231,7 @@ Let's hope that I won't have to change it later when routing.
 Next time, I'll finish wiring the missing pins in the schematics, and finally start routing. 
 
 **Total time spent : 3.62 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/OZPm7NW8XQ7W/timelapse-OZPm7NW8XQ7W.mp4
@@ -257,6 +263,7 @@ I also oriented the IMU correctly to match the orientation found on the Pixhawk 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%206.png)
 
 **Total time spent : 1.92 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/hR7qEU7FoYo1/timelapse-hR7qEU7FoYo1.mp4
@@ -289,6 +296,7 @@ Now all that's left is routing the 5V and 3.3V lines, and making ground planes o
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%207.png)
 
 **Total time spent : 1.83 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/1WGJ-JmlR4-i/timelapse-1WGJ-JmlR4-i.mp4
@@ -330,6 +338,7 @@ Next time I'll check that everything is okay, and start modeling the 3D printed 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%209.png)
 
 **Total time spent : 5.03 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/kaDRAMpOwbxL/timelapse-kaDRAMpOwbxL.mp4
@@ -356,6 +365,7 @@ I then exported a STEP file of the PCB with the tall components to make the encl
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2010.png)
 
 **Total time spent : 0.5 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/9WJQxDBIjpaa/timelapse-9WJQxDBIjpaa.mp4
@@ -387,6 +397,7 @@ It's already 5AM, so I will go to sleep and try again next time.
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2011.png)
 
 **Total time spent : 3.25 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/TIoPenXLX0ha/timelapse-TIoPenXLX0ha.mp4
@@ -427,6 +438,7 @@ Tomorrow I'll be making the 3D printed case, Zine page, and Github repository ho
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2012.png)
 
 **Total time spent : 2.05 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/ra6n836kwZNi/timelapse-ra6n836kwZNi.mp4
@@ -455,6 +467,7 @@ I really need to work more efficiently and with more motivation. I want to submi
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2013.png)
 
 **Total time spent : 2 hours**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/JxsGQpetfv-G/timelapse-JxsGQpetfv-G.mp4
@@ -488,6 +501,7 @@ Next time I'll be making a sticker that will go on the top of the case that will
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2014.png)
 
 **Total time spent : 1.33 hours**
+
 ## Recording Links
 
 - https://lookout.hackclub.com/api/media/3cdaa5c7-adb0-4cf9-916d-ba3b7ea85d7e/video.mp4
@@ -547,6 +561,7 @@ I will leave the Zine page for another day until I make sure to obtain my Visa.
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2016.png)
 
 **Total time spent : 1 hour**
+
 ## Recording Links
 
 - https://public.lapse-hackclub.link/timelapses/X6jQ5FHjqyFe/timelapse-X6jQ5FHjqyFe.mp4

@@ -78,3 +78,13 @@ Project made by : **Oussama NAOUAR**
 Total logged working hours : **46 hrs**
 
 Made as part of the **Hack Club Forge** program.
+
+## BOM 💵
+
+|Part         |Manufacturer|Price (USD)|Shipping (USD)||
+|-------------|------------|-----------|--------------|--------------|
+|PCB          |JLC PCB     |18.61      |35.01         ||
+|PCB Assembly |JLC PCB     |215        |              ||
+|             |            |           |              ||
+|Total        |            |           |              |268.62        |
+

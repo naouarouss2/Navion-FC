@@ -86,5 +86,5 @@ Made as part of the **Hack Club Forge** program.
 |PCB          |JLC PCB     |18.61      |
 |PCB Assembly |JLC PCB     |215        |
 |Shipping     |FedEx       |35.01      |
-|Total                     |268.62     |
+|Total        |            |268.62     |
 

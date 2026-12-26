@@ -655,6 +655,8 @@ So I spent a lot of time on saving and matching old journal images from the Fall
 
 ## Content
 
+**21-12-2023**
+
 Today I planned on finishing this project, but unfortunately that didn't happen :/
 I got extremely close tho :)
 
@@ -679,3 +681,30 @@ As for the parts orientation, it got very late, so I had to log off.
 ## Recording Links 
 - https://lapse.hackclub.com/timelapse/H-kanxFt_ftC
 - https://lapse.hackclub.com/timelapse/y6OuRWLLM-D1
+
+# Entry 20
+
+## Content 
+
+**23-12-2026**
+
+Today I decided to finish the last thing left, which is to fix the orientation of the parts on the PCB in the production files.
+
+I first started by assigning the LCSC part numbers for the new components I replaced last time.
+
+I then exported all of the manufacturing parts using the Fabrication Toolkit in KiCAD.
+
+I opened the JLCONE app to upload the files to see if everything is alright and to check which parts are oriented wrong. But for some reason, no matter what I did, the JLCONE app didn't want to work for me, so I went on the [JLC PCB website](https://jlcpcb.com/)
+
+At first, I started going through each component one by one and noting which way it should be rotated to go back and fix that later. But I discovered that JLCPCB allows you to rotate the components directly inside of the board preview, which saves a lot of time.
+
+And in the end, the PCB will cost me around **$ 280**
+
+Now all that's left before shipping is updating all of the files in my [GitHub repository](https://github.com/naouarouss2/Navion-FC) and organizing them.
+
+![image]()
+
+**Total time spent : hours**
+
+## Recording Links
+

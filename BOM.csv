@@ -1,5 +1,5 @@
-﻿Part,Manufacturer,Price (USD),Shipping (USD)
-PCB,JLC PCB,18.61,35.01
+﻿Part,Manufacturer,Price (USD),
+PCB,JLC PCB,18.61,
 PCB Assembly ,JLC PCB,215,
-,,,
-Total,,,268.62
+Shipping,FedEx,35.01,
+Total,,268.62,

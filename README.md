@@ -50,15 +50,11 @@ That's why I made my flight controller extremely modular and versatile.
 
 ### Schematic
 
-<img width="4960" height="3507" alt="image" src="https://github.com/user-attachments/assets/37276798-0427-413a-8887-e5d0241f29fb" />
+<img width="4096" height="2896" alt="image" src="https://github.com/user-attachments/assets/71846872-0f1b-4185-89c0-578cdbc98237" />
 
 ### Routing
 
-<img width="1177" height="818" alt="image" src="https://github.com/user-attachments/assets/51dcb585-e58f-458f-b954-c37ecdbd4add" />
-
-### 3D View
-
-<img width="1080" height="823" alt="image" src="https://github.com/user-attachments/assets/2892fb74-9cbe-479c-8d38-4aa69b9580b1" />
+<img width="1053" height="801" alt="image" src="https://github.com/user-attachments/assets/1aa17a6e-e775-4749-b414-447b372fd61a" />
 
 ## 3D Deisgn 🎨
 
@@ -74,9 +70,11 @@ This flight controller will run a custom ported version of the **[Ardupilot firm
 
 This project is still untested.
 
+Please do not order yet, as this PCB design hadn't been confirmed for manufacturing yet.
+
 ## Credits ❤️
 Project made by : **Oussama NAOUAR**
 
-Total logged working hours : **40 hrs**
+Total logged working hours : **46 hrs**
 
-Made as part of the **Hack Club Fallout** program.
+Made as part of the **Hack Club Forge** program.

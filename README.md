@@ -81,10 +81,10 @@ Made as part of the **Hack Club Forge** program.
 
 ## BOM 💵
 
-|Part         |Manufacturer|Price (USD)|Shipping (USD)||
-|-------------|------------|-----------|--------------|--------------|
-|PCB          |JLC PCB     |18.61      |35.01         ||
-|PCB Assembly |JLC PCB     |215        |              ||
-|             |            |           |              ||
-|Total        |            |           |              |268.62        |
+|Part         |Manufacturer|Price (USD)|
+|-------------|------------|-----------|
+|PCB          |JLC PCB     |18.61      |
+|PCB Assembly |JLC PCB     |215        |
+|Shipping     |FedEx       |35.01      |
+|Total                     |268.62     |
 

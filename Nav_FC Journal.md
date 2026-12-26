@@ -702,9 +702,13 @@ And in the end, the PCB will cost me around **$ 280**
 
 Now all that's left before shipping is updating all of the files in my [GitHub repository](https://github.com/naouarouss2/Navion-FC) and organizing them.
 
-![image]()
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2022.png)
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2023.png)
 
-**Total time spent : hours**
+**Total time spent : 0.85 hours**
 
 ## Recording Links
+
+- https://lapse.hackclub.com/timelapse/cCOaI6vMzcQy
+- https://lapse.hackclub.com/timelapse/2-DbcD4WNNR3
 

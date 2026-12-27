@@ -741,7 +741,9 @@ And now, finally, after almost 6 months and 48 hours of work, my project should 
 
 **Also a previous submission got rejected in another program because emojis in the README made it look like AI. However, it's not. I lapsed writing the README.**
 
-![image]()
+**BOM total is an approximation as the MPU-9250 is out of stock. So the total is $262.28 + IMU price**
+
+![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2024.png)
 
 **Total time spent : 0.9 hours**
 

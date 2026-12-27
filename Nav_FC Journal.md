@@ -639,6 +639,8 @@ Next time I will try to finish everything and hopefully finish this project and 
 
 ## Content
 
+**21-12-2026**
+
 I started journaling my 17th entry, and when I tried attaching an image to the journal file and upload it to Github, I found out that no image was uploaded from the Fallout journal, and that local images were just uploaded in a messy way to the main repository folder.
 
 So I spent a lot of time on saving and matching old journal images from the Fallout website, copied them to a new folder in my repo, pushed them, and put the github link for each one of them in my journal.
@@ -712,3 +714,38 @@ Now all that's left before shipping is updating all of the files in my [GitHub r
 - https://lapse.hackclub.com/timelapse/cCOaI6vMzcQy
 - https://lapse.hackclub.com/timelapse/2-DbcD4WNNR3
 
+# Entry 21
+
+## Content
+
+**26-12-2026**
+
+This time I had to make sure that my project is ready to be submitted.
+
+So I started by checking the files in my repository and putting new/edited ones.
+I copied my new PCB schematics and routing, and made sure to add all of the libaries that I manually downloaded/included. I also included the production files and a newly exported STEP file.
+
+I then edited the README file and added new images of the schematic and PCB.
+
+After that, I headed to the Forge website to check the submission requirements and see if I missed something.
+
+I created a BOM table on Excel and exported it as CSV to include it in the repo and README.
+
+I remembered to check the my project pitch on Slack to see if it was still relevent, but it wasn't. The BOM estimation is way off, and I didn't put a tier. And for some reason, I couldn't edit my pitch.
+
+By the time of writing this journal, I was told that it wasn't necessary to edit the pitch, so I'll leave it like that.
+
+And now, finally, after almost 6 months and 48 hours of work, my project should be ready to be submitted !
+
+**Note to reviewer : Total project time should be 47.81 hours, as some work was recorded using Lookout when Lapse was down in the summer, so it wasn't synced to Hackatime. You can verify that by checking my journaled time, and by checking my [Fallout journal](https://fallout.hackclub.com/projects/3955). I also did some off-screen work that I forgot to record, to adapt the journal header format. I don't know how it can be counted, but it took some time.**
+
+**Also a previous submission got rejected in another program because emojis in the README made it look like AI. However, it's not. I lapsed writing the README.**
+
+![image]()
+
+**Total time spent : 0.9 hours**
+
+## Recording Links
+
+- https://lapse.hackclub.com/timelapse/-P3MAZO9htEM
+- https://lapse.hackclub.com/timelapse/FzBghvZH6fA8

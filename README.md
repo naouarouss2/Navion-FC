@@ -81,10 +81,13 @@ Made as part of the **Hack Club Forge** program.
 
 ## BOM 💵
 
-|Part         |Manufacturer|Price (USD)|
-|-------------|------------|-----------|
-|PCB          |JLC PCB     |18.61      |
-|PCB Assembly |JLC PCB     |215        |
-|Shipping     |FedEx       |35.01      |
-|Total        |            |268.62     |
-
+|Part             |Quantity|Service Provider     |Link                                                                                                              |Unit Price (USD)|Total Price|
+|-----------------|--------|---------------------|------------------------------------------------------------------------------------------------------------------|----------------|-----------|
+|PCB              |1       |JLC PCB              |N/A                                                                                                               |18.61           |18.61      |
+|PCB Assembly     |1       |JLC PCB              |N/A                                                                                                               |215             |215        |
+|Shipping         |1       |FedEx                |N/A                                                                                                               |35.01           |35.01      |
+|JST-XH Connectors|1       |Tuni Smart Innovation|https://tuni-smart-innovation.com/products/kit-connecteur-xh-2p-3p-4p-5-broches-2-54mm?_pos=4&_sid=b86ec507d&_ss=r|5.87            |5.87       |
+|Push Buttons     |2       |Tuni Smart Innovation|https://tuni-smart-innovation.com/products/bouton-poussoir-4pin-6x6x14mm?_pos=9&_sid=8aa0d1645&_ss=r              |0.16            |0.32       |
+|2.54mm Male Pins |3       |Tuni Smart Innovation|https://tuni-smart-innovation.com/products/barrette-secable-2-54-m-m-40-pines?_pos=6&_sid=9c7679a70&_ss=r         |0.16            |0.48       |
+|MicroSD Card     |1       |Tuni Smart Innovation|https://tuni-smart-innovation.com/products/carte-memoire-sandisk-32gb-classe-10?_pos=15&_sid=e830af131&_ss=r      |7.45            |7.45       |
+|Total            |        |                     |                                                                                                                  |                |282.74     |

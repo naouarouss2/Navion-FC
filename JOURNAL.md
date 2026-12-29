@@ -740,12 +740,6 @@ By the time of writing this journal, I was told that it wasn't necessary to edit
 
 And now, finally, after almost 6 months and 48 hours of work, my project should be ready to be submitted !
 
-**Note to reviewer : Total project time should be 47.81 hours, as some work was recorded using Lookout when Lapse was down in the summer, so it wasn't synced to Hackatime. You can verify that by checking my journaled time, and by checking my [Fallout journal](https://fallout.hackclub.com/projects/3955). I also did some off-screen work that I forgot to record, to adapt the journal header format. I don't know how it can be counted, but it took some time.**
-
-**Also a previous submission got rejected in another program because emojis in the README made it look like AI. However, it's not. I lapsed writing the README.**
-
-**BOM total is an approximation as the MPU-9250 is out of stock. So the total is $262.28 + IMU price**
-
 <img width="897" height="335" alt="image 24" src="https://github.com/user-attachments/assets/a4942f8c-d388-4d0e-8f63-ce4f5a0506c1" />
 
 **Total time spent: 0.9 hours**

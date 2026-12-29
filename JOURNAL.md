@@ -35,7 +35,7 @@ I took a lot of inspiration from the [Merlyn411 FlightController project](https:
 
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(2).png)
 
-**Total time spent : 2.11 hours**
+**Total time spent: 2.11 hours**
 
 ## Recording Links
 
@@ -95,7 +95,7 @@ And finally, I checked for missing connections and marked all of the N.C. pins w
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image.png)
 
-**Total time spent : 5.68 hours**
+**Total time spent: 5.68 hours**
 
 ## Recording Links
 
@@ -148,7 +148,7 @@ Tomorrow I'll tidy up the schematic, and look at it very closely to catch any mi
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(1).png)
 
-**Total time spent : 5.42 hours**
+**Total time spent: 5.42 hours**
 
 ## Recording Links
 
@@ -192,7 +192,7 @@ Now I can say that the schematic is complete.
 
 Next time, I will start doing the PCB layout and routing. It will be fun :)
 
-**Total time spent : 1.65 hours**
+**Total time spent: 1.65 hours**
 
 ## Recording Links
 
@@ -230,7 +230,7 @@ Let's hope that I won't have to change it later when routing.
 
 Next time, I'll finish wiring the missing pins in the schematics, and finally start routing. 
 
-**Total time spent : 3.62 hours**
+**Total time spent: 3.62 hours**
 
 ## Recording Links
 
@@ -262,7 +262,7 @@ I also oriented the IMU correctly to match the orientation found on the Pixhawk 
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%206.png)
 
-**Total time spent : 1.92 hours**
+**Total time spent: 1.92 hours**
 
 ## Recording Links
 
@@ -295,7 +295,7 @@ Now all that's left is routing the 5V and 3.3V lines, and making ground planes o
  
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%207.png)
 
-**Total time spent : 1.83 hours**
+**Total time spent: 1.83 hours**
 
 ## Recording Links
 
@@ -337,7 +337,7 @@ Next time I'll check that everything is okay, and start modeling the 3D printed 
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%209.png)
 
-**Total time spent : 5.03 hours**
+**Total time spent: 5.03 hours**
 
 ## Recording Links
 
@@ -364,7 +364,7 @@ I then exported a STEP file of the PCB with the tall components to make the encl
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2010.png)
 
-**Total time spent : 0.5 hours**
+**Total time spent: 0.5 hours**
 
 ## Recording Links
 
@@ -396,7 +396,7 @@ It's already 5AM, so I will go to sleep and try again next time.
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2011.png)
 
-**Total time spent : 3.25 hours**
+**Total time spent: 3.25 hours**
 
 ## Recording Links
 
@@ -437,7 +437,7 @@ Tomorrow I'll be making the 3D printed case, Zine page, and Github repository ho
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2012.png)
 
-**Total time spent : 2.05 hours**
+**Total time spent: 2.05 hours**
 
 ## Recording Links
 
@@ -500,7 +500,7 @@ Next time I'll be making a sticker that will go on the top of the case that will
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2014.png)
 
-**Total time spent : 1.33 hours**
+**Total time spent: 1.33 hours**
 
 ## Recording Links
 
@@ -535,7 +535,7 @@ Here is the final result :
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2015.png)
 
-**Total time spent : 2.17 hours**
+**Total time spent: 2.17 hours**
 
 ## Recording Links
 
@@ -560,7 +560,7 @@ I will leave the Zine page for another day until I make sure to obtain my Visa.
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2016.png)
 
-**Total time spent : 1 hour**
+**Total time spent: 1 hour**
 
 ## Recording Links
 
@@ -601,7 +601,7 @@ So for next time, I will have to figure out the parts' orentations and replace p
 
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2017.png)
 
-**Total time spent : 2.3 hours**
+**Total time spent: 2.3 hours**
 
 ## Recording Links
 
@@ -630,7 +630,7 @@ Next time I will try to finish everything and hopefully finish this project and 
 
 ![alt text](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2018.png)
 
-**Total time spent : 0.75 hours**
+**Total time spent: 0.75 hours**
 
 ## Recording Links
 - https://lapse.hackclub.com/timelapse/SUi_ffWoML1x
@@ -647,7 +647,7 @@ So I spent a lot of time on saving and matching old journal images from the Fall
 
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2019.png)
 
-**Total time spent : 1 hour**
+**Total time spent: 1 hour**
 
 ## Recording Links
 - https://lapse.hackclub.com/timelapse/c2t3Ij_LxWrS
@@ -678,7 +678,7 @@ As for the parts orientation, it got very late, so I had to log off.
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2020.png)
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2021.png)
 
-**Total time spent : 2.4 hours**
+**Total time spent: 2.4 hours**
 
 ## Recording Links 
 - https://lapse.hackclub.com/timelapse/H-kanxFt_ftC
@@ -707,7 +707,7 @@ Now all that's left before shipping is updating all of the files in my [GitHub r
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2022.png)
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2023.png)
 
-**Total time spent : 0.85 hours**
+**Total time spent: 0.85 hours**
 
 ## Recording Links
 
@@ -745,7 +745,7 @@ And now, finally, after almost 6 months and 48 hours of work, my project should 
 
 ![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2024.png)
 
-**Total time spent : 0.9 hours**
+**Total time spent: 0.9 hours**
 
 ## Recording Links
 

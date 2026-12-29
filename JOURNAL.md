@@ -466,7 +466,7 @@ I really need to work more efficiently and with more motivation. I want to submi
 
 ![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2013.png)
 
-**Total time spent : 2 hours**
+**Total time spent: 2 hours**
 
 ## Recording Links
 

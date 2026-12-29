@@ -33,7 +33,7 @@ I also made the reset button for the MCU, but I will continue working on the MCU
 
 I took a lot of inspiration from the [Merlyn411 FlightController project](https://github.com/YeetTheAnson/Merlyn411-FlightController/tree/main/PCB) and tried following its schematic in the difficult parts that I couldn't really understand, like the USB-C connector.
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(2).png)
+<img width="3507" height="2480" alt="image (2)" src="https://github.com/user-attachments/assets/98868d39-a25e-40b3-b2b9-a57887b95eb6" />
 
 **Total time spent: 2.11 hours**
 
@@ -93,7 +93,7 @@ And finally, I checked for missing connections and marked all of the N.C. pins w
 
 **P.S. :** I also fixed some symbols while going through the schematic to avoid confusion when routing the PCB later.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image.png)
+<img width="4960" height="3507" alt="image" src="https://github.com/user-attachments/assets/109a2cc6-ffd5-4357-b535-e819e3ab0670" />
 
 **Total time spent: 5.68 hours**
 
@@ -146,7 +146,7 @@ I left some pins not connected. Those didn't require any special features, so th
 
 Tomorrow I'll tidy up the schematic, and look at it very closely to catch any mistake, before hopping into the painful, yet enjoyable routing process :)
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(1).png)
+<img width="4960" height="3507" alt="image (1)" src="https://github.com/user-attachments/assets/b607d57d-c36e-42ca-bb94-52dbbcac0682" />
 
 **Total time spent: 5.42 hours**
 
@@ -170,7 +170,7 @@ So I divided the sheet into sections and tried to label everything and make it a
 
 And in the end, I accidentally made a perfect poster :
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%20(3).png)
+<img width="4960" height="3507" alt="image (3)" src="https://github.com/user-attachments/assets/6630ad94-1969-4db0-a055-c4d9056caa48" />
 
 It came out so clean :) I might actually print it on an A3 sheet.
 
@@ -223,8 +223,9 @@ I made some mounting holes to be able to secure the PCB to its future 3D printed
 
 Now, this should be the final layout of the PCB.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%204.png)
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%205.png)
+<img width="1057" height="782" alt="image 4" src="https://github.com/user-attachments/assets/f14b62da-a406-4154-9f3a-d0c32d6b0a45" />
+
+<img width="1080" height="813" alt="image 5" src="https://github.com/user-attachments/assets/d9ca7d65-ca11-45fe-a121-2dce1e2f611b" />
 
 Let's hope that I won't have to change it later when routing.
 
@@ -260,7 +261,7 @@ I also routed some pull-up resistors, and the USB-C connector ESD protection on 
 
 I also oriented the IMU correctly to match the orientation found on the Pixhawk controllers, which is the default orientation Ardupilot expects, meaning the X axis aligned with the forward direction. And then, I routed the IMU to the MCU and its resistors and capacitors.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%206.png)
+<img width="1144" height="807" alt="image 6" src="https://github.com/user-attachments/assets/209f19f7-b5db-4a6a-a61d-d0b96163fcb1" />
 
 **Total time spent: 1.92 hours**
 
@@ -293,7 +294,7 @@ I wanted to change the buzzer's GPIO pin, but most of the timer pins were alread
 
 Now all that's left is routing the 5V and 3.3V lines, and making ground planes on the top and bottom layers.
  
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%207.png)
+<img width="1138" height="823" alt="image 7" src="https://github.com/user-attachments/assets/d321b1ff-ad83-4407-9bed-e1d7b469a161" />
 
 **Total time spent: 1.83 hours**
 
@@ -333,9 +334,9 @@ I realized that I placed the MicroSD card reader very far inwards so I had to mo
 
 Next time I'll check that everything is okay, and start modeling the 3D printed case and preparing the config file for ArduPilot.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%208.png)
+<img width="1147" height="822" alt="image 8" src="https://github.com/user-attachments/assets/10f92123-425b-481c-a9ad-0ed4ada3333f" />
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%209.png)
+<img width="1139" height="852" alt="image 9" src="https://github.com/user-attachments/assets/8483fee2-e376-435c-8a2f-26c984ed5143" />
 
 **Total time spent: 5.03 hours**
 
@@ -362,7 +363,7 @@ I also added a jumper to connect both 5V rails in case I want to power the fligh
 
 I then exported a STEP file of the PCB with the tall components to make the enclosure later.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2010.png)
+<img width="1137" height="822" alt="image 10" src="https://github.com/user-attachments/assets/7877134f-af5f-4312-b04f-0bb1b615bdb8" />
 
 **Total time spent: 0.5 hours**
 
@@ -394,7 +395,7 @@ When I tried cloning the repo, I got an error.
 
 It's already 5AM, so I will go to sleep and try again next time.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2011.png)
+<img width="1920" height="1020" alt="image 11" src="https://github.com/user-attachments/assets/f38f13c8-0589-402d-af4e-84659fc720e3" />
 
 **Total time spent: 3.25 hours**
 
@@ -435,7 +436,7 @@ I hoped for a 6-hour lock-in session today, but I ended up barely reaching 2 hou
 
 Tomorrow I'll be making the 3D printed case, Zine page, and Github repository hopefully. I really want to submit this project as soon as possible.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2012.png)
+<img width="967" height="135" alt="image 12" src="https://github.com/user-attachments/assets/3bfce022-a086-4b5b-9ee9-56eb2c29db43" />
 
 **Total time spent: 2.05 hours**
 
@@ -464,7 +465,7 @@ I also have to add some kind of mechanism to bring the buttons to the top so tha
 
 I really need to work more efficiently and with more motivation. I want to submit this project as soon as possible to be able to move onto something else.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2013.png)
+<img width="1242" height="682" alt="image 13" src="https://github.com/user-attachments/assets/1ab434ea-2e2f-4fbc-b078-009e75f75cb1" />
 
 **Total time spent: 2 hours**
 
@@ -498,7 +499,7 @@ I also started preparing the Github repository.
 
 Next time I'll be making a sticker that will go on the top of the case that will have labels for each connector, put the remaining files inside of the repo, write the README, make the zine page and finally submit !
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2014.png)
+<img width="1043" height="633" alt="image 14" src="https://github.com/user-attachments/assets/3c14bbb6-88d8-4b23-9ca4-40b4a9f42dff" />
 
 **Total time spent: 1.33 hours**
 
@@ -533,7 +534,7 @@ I kept slicing the file in real time to check that the text can be printed clean
 
 Here is the final result :
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2015.png)
+<img width="931" height="741" alt="image 15" src="https://github.com/user-attachments/assets/dd410e09-1f32-4ff7-b581-306b3bf7e6cb" />
 
 **Total time spent: 2.17 hours**
 
@@ -558,7 +559,7 @@ I then added all of the files inside of the repo and it should be ready for subm
 
 I will leave the Zine page for another day until I make sure to obtain my Visa.
 
-![image.png](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2016.png)
+<img width="1137" height="280" alt="image 16" src="https://github.com/user-attachments/assets/430c0822-b04a-4a66-9971-1cceb5354423" />
 
 **Total time spent: 1 hour**
 
@@ -599,7 +600,7 @@ There were also some components that were out of stock, like the USB-C port, whi
 
 So for next time, I will have to figure out the parts' orentations and replace parts that are out of stock.
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2017.png)
+<img width="497" height="252" alt="image 17" src="https://github.com/user-attachments/assets/4fb8c045-c490-44de-bc8f-f6f89e3cdc00" />
 
 **Total time spent: 2.3 hours**
 
@@ -628,7 +629,7 @@ Also a lot of components were not oriented properly.
 
 Next time I will try to finish everything and hopefully finish this project and submit it. I want to start other projects.
 
-![alt text](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2018.png)
+<img width="909" height="640" alt="image 18" src="https://github.com/user-attachments/assets/85765b55-0857-4a1d-8aa2-3e4c1fb58d3b" />
 
 **Total time spent: 0.75 hours**
 
@@ -645,7 +646,7 @@ I started journaling my 17th entry, and when I tried attaching an image to the j
 
 So I spent a lot of time on saving and matching old journal images from the Fallout website, copied them to a new folder in my repo, pushed them, and put the github link for each one of them in my journal.
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2019.png)
+<img width="910" height="309" alt="image 19" src="https://github.com/user-attachments/assets/be6d92f6-f2f3-4301-8d16-7ee3b1e0125f" />
 
 **Total time spent: 1 hour**
 
@@ -675,8 +676,9 @@ So I redid the wiring and routing again to accomodate the new model.
 
 As for the parts orientation, it got very late, so I had to log off. 
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2020.png)
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2021.png)
+<img width="635" height="493" alt="image 20" src="https://github.com/user-attachments/assets/ac7df44c-f614-4955-971d-2f93b39f9ac7" />
+
+<img width="693" height="419" alt="image 21" src="https://github.com/user-attachments/assets/4cc6dac6-9a06-448c-ba0f-78f1f9fb3f15" />
 
 **Total time spent: 2.4 hours**
 
@@ -704,8 +706,9 @@ And in the end, the PCB will cost me around **$ 280**
 
 Now all that's left before shipping is updating all of the files in my [GitHub repository](https://github.com/naouarouss2/Navion-FC) and organizing them.
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2022.png)
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2023.png)
+<img width="918" height="715" alt="image 22" src="https://github.com/user-attachments/assets/bf941a20-c17f-42ef-b1ac-8d053d274242" />
+
+<img width="365" height="121" alt="image 23" src="https://github.com/user-attachments/assets/f7223645-53b5-445f-ba01-23a1d6495b32" />
 
 **Total time spent: 0.85 hours**
 
@@ -743,7 +746,7 @@ And now, finally, after almost 6 months and 48 hours of work, my project should 
 
 **BOM total is an approximation as the MPU-9250 is out of stock. So the total is $262.28 + IMU price**
 
-![image](https://github.com/naouarouss2/Navion-FC/blob/main/Journal%20Images/image%2024.png)
+<img width="897" height="335" alt="image 24" src="https://github.com/user-attachments/assets/a4942f8c-d388-4d0e-8f63-ce4f5a0506c1" />
 
 **Total time spent: 0.9 hours**
 
